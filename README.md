@@ -13,6 +13,11 @@ Only this version can work wil charged molecules
 
 
 ```bash
+# clone this repo
+
+git clone -b working-for-me https://github.com/nonsensejoke/clone-espaloma-charge clone-espaloma-charge
+
+# setup environment
 conda create -n espaloma-1 python=3.12
 conda activate espaloma-1
 pip install torch==2.3.1
