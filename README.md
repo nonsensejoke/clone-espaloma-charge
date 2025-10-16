@@ -7,6 +7,22 @@ Standalone charge assignment from Espaloma framework. https://doi.org/10.1039/D2
 
 ## Installation
 
+### install from source 
+
+Only this version can work wil charged molecules
+
+
+```bash
+conda create -n espaloma-1 python=3.12
+conda activate espaloma-1
+pip install torch==2.3.1
+conda install conda-forge::dgl=2.3.0
+conda install conda-forge::rdkit=2024.03.4
+pip install torchdata==0.7.1
+cd clone-espaloma-charge/
+pip install -e .
+```
+
 ### conda-forge
 
 We recomend installing `espaloma_charge` via conda-forge:
